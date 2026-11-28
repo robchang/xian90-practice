@@ -1,0 +1,74 @@
+{
+  "day": 8,
+  "date": "2026-11-28",
+  "story": {
+    "title": "Today's goal: line 9, the quote, said with weight",
+    "content": "Today: line 9 sounds calm and meaningful, with 问心无愧 slow and clear. Build it in four chunks: 后来我明白了 / 祖父九十岁时说过 / 做事情 / 要问心无愧. No progress file yet: tap \"Send progress to my coach\" in the app's Progress screen and paste it in the chat so I can tailor tomorrow.",
+    "keySentence": {
+      "chinese": "后来我明白了。祖父九十岁时说过：做事情，要问心无愧。",
+      "pinyin": "Hòulái wǒ míngbai le. Zǔfù jiǔshí suì shí shuōguo: zuò shìqing, yào wèn xīn wú kuì.",
+      "english": "Later I understood. When my grandfather was ninety he said: in whatever you do, keep a clear conscience."
+    }
+  },
+  "vocabulary": [
+    {
+      "chinese": "明白",
+      "pinyin": "míngbai",
+      "english": "to understand",
+      "example": "我明白了。Wǒ míngbai le."
+    },
+    {
+      "chinese": "说过",
+      "pinyin": "shuōguo",
+      "english": "once said",
+      "example": "他说过。Tā shuōguo."
+    },
+    {
+      "chinese": "做事情",
+      "pinyin": "zuò shìqing",
+      "english": "to do things",
+      "example": "做事情，要认真。Zuò shìqing, yào rènzhēn."
+    },
+    {
+      "chinese": "问心无愧",
+      "pinyin": "wèn xīn wú kuì",
+      "english": "a clear conscience",
+      "example": "要问心无愧。Yào wèn xīn wú kuì."
+    },
+    {
+      "chinese": "九十岁",
+      "pinyin": "jiǔshí suì",
+      "english": "ninety years old",
+      "example": "祖父九十岁。Zǔfù jiǔshí suì."
+    }
+  ],
+  "practiceLines": [
+    {
+      "chinese": "后来我明白了。祖父九十岁时说过：做事情，要问心无愧。",
+      "pinyin": "Hòulái wǒ míngbai le. Zǔfù jiǔshí suì shí shuōguo: zuò shìqing, yào wèn xīn wú kuì.",
+      "english": "Later I understood. When my grandfather was ninety he said: in whatever you do, keep a clear conscience."
+    }
+  ],
+  "pronunciationTip": "PRONUNCIATION CLINIC. (1) Third tones together: 祖父 zǔfù, 九十 jiǔshí and 我 wǒ. When two 3rd tones meet, the first rises a little, like a quick \"huh?\". 九 in 九十 is spoken a bit like jiú, but only the next tone matters, so keep it light. (2) wú kuì: 无 wú is a 2nd tone (rising), said with rounded lips like \"woo\". 愧 kuì is 4th tone: start with \"k\", then \"way\", falling hard, like \"kway\". Contrast: 无愧 wú kuì vs 问心 wèn xīn (falling vs rising on the first syllable, 问 wèn is 4th). (3) sh vs s and neutral tones: 十 shí, 事 shì and 说 shuō use \"sh\" with the tongue curled back. Contrast: 九十 jiǔshí vs 事情 shìqing. Light tones: 明白 míngbai, 了 le, 过 guo, 事情 shìqing: the second syllable is short and soft. DELIVERY: pause fully after 明白了 (breathe). Say 祖父九十岁时说过 in one flow, then a short pause after the colon. Stress 做事情 lightly, then slow down: 要 / 问心 / 无愧, with the most weight on 问心无愧. Pace: about 8 to 9 seconds for the whole line, slower on the last four syllables.\n**Daily run-through:** read all 13 lines of the main speech aloud once (about 90 sec), then listen to full_speech_normal.mp3 once. Practice plan (10–15 min): listen to today's shadowing.mp3 (3 min); shadow each chunk twice, then the whole line twice; record line 9 in the app's Speak coach and compare; listen to full_speech_normal.mp3 once.",
+  "quiz": [
+    {
+      "id": "q8-1",
+      "type": "character-to-meaning",
+      "question": "Review from Day 7: in 我从一岁起 and 有一点, how do you say 一?",
+      "correct": "yí suì before the 4th tone 岁, and yìdiǎn before the 3rd tone 点.",
+      "options": [
+        "yí suì before the 4th tone 岁, and yìdiǎn before the 3rd tone 点."
+      ]
+    }
+  ],
+  "audioFiles": {
+    "story": "/audio/daily/day-08/lines/line_01.mp3",
+    "vocab": [
+      "/audio/daily/day-08/words.mp3"
+    ],
+    "shadowing": "/audio/daily/day-08/shadowing.mp3",
+    "words": "/audio/daily/day-08/words.mp3",
+    "fullNormal": "/audio/daily/day-08/full_normal.mp3",
+    "fullSlow": "/audio/daily/day-08/full_slow.mp3"
+  }
+}
