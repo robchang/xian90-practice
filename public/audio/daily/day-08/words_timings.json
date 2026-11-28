@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "audio": "words.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "words": [
+    {
+      "chinese": "明白",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 0.0,
+          "end": 0.679
+        },
+        {
+          "start": 2.909,
+          "end": 3.511
+        }
+      ]
+    },
+    {
+      "chinese": "说过",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 5.78,
+          "end": 6.381
+        },
+        {
+          "start": 8.662,
+          "end": 9.246
+        }
+      ]
+    },
+    {
+      "chinese": "做事情",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 11.544,
+          "end": 12.225
+        },
+        {
+          "start": 14.519,
+          "end": 15.196
+        }
+      ]
+    },
+    {
+      "chinese": "问心无愧",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 17.469,
+          "end": 18.699
+        },
+        {
+          "start": 20.93,
+          "end": 22.16
+        }
+      ]
+    },
+    {
+      "chinese": "九十岁",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 24.403,
+          "end": 25.406
+        },
+        {
+          "start": 27.661,
+          "end": 28.655
+        }
+      ]
+    },
+    {
+      "chinese": "无愧",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 30.89,
+          "end": 31.525
+        },
+        {
+          "start": 33.851,
+          "end": 34.471
+        }
+      ]
+    },
+    {
+      "chinese": "问心",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 36.807,
+          "end": 37.448
+        },
+        {
+          "start": 39.673,
+          "end": 40.536
+        }
+      ]
+    }
+  ]
+}
