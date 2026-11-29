@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { assetUrl } from '../assetUrl'
+import RubyText from './RubyText'
 import {
   activeWordIndex,
   fetchTimings,
@@ -111,8 +112,9 @@ export default function WordsAudioPlayer({ audioUrl, title = 'Words audio', timi
                 data-testid={i === active ? 'word-active' : undefined}
                 data-word-index={i}
               >
-                <span className="word-zh">{word.chinese}</span>
-                <span className="word-py">{word.pinyin}</span>
+                <span className="word-zh">
+                  <RubyText chinese={word.chinese} pinyin={word.pinyin} />
+                </span>
                 <span className="word-en">{word.english}</span>
               </button>
             </li>

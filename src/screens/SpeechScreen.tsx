@@ -5,6 +5,7 @@ import { playReference } from '../speakAudio'
 import { lineNeedsNewAudio } from '../speechRevision'
 import WordsAudioPlayer from '../components/WordsAudioPlayer'
 import ScriptView from '../components/ScriptView'
+import RubyText from '../components/RubyText'
 import {
   activeLineIndex,
   fetchTimings,
@@ -137,8 +138,13 @@ export default function SpeechScreen({
         <div className="podium-content">
           {speechLines.map((line) => (
             <div key={line.number} className="podium-line">
-              <div className="podium-chinese">{line.chinese}</div>
-              {showPinyin && <div className="podium-pinyin">{line.pinyin}</div>}
+              <div className="podium-chinese">
+                {showPinyin ? (
+                  <RubyText className="ruby-line--dark" chinese={line.chinese} pinyin={line.pinyin} />
+                ) : (
+                  line.chinese
+                )}
+              </div>
             </div>
           ))}
         </div>
@@ -278,8 +284,13 @@ export default function SpeechScreen({
               >
                 <div className="line-number">{line.number}</div>
                 <div className="line-content">
-                  <div className="line-chinese">{line.chinese}</div>
-                  {showPinyin && <div className="line-pinyin">{line.pinyin}</div>}
+                  <div className="line-chinese">
+                    {showPinyin ? (
+                      <RubyText chinese={line.chinese} pinyin={line.pinyin} />
+                    ) : (
+                      line.chinese
+                    )}
+                  </div>
                   {showEnglish && <div className="line-english">{line.english}</div>}
                   {originals.length > 0 && lineNeedsNewAudio(line, originals) && (
                     <p className="audio-needed">New audio needed — playing a device voice for this line.</p>

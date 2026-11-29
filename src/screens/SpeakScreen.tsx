@@ -24,6 +24,7 @@ import {
 import { detectPitch } from '../scoring';
 import { startLiveRecognition, transcribeRecording } from '../recognition';
 import { preferTapToTalk, useLiveSpeechRecognition } from '../platform';
+import RubyText from '../components/RubyText';
 import { shouldScoreAttempt } from '../vad';
 import {
   diag,
@@ -539,8 +540,9 @@ export default function SpeakScreen({
       </div>
 
       <div className="coach-card" data-testid="coach-prompt">
-        <div className="coach-chinese">{current.chinese}</div>
-        <div className="coach-pinyin">{current.pinyin}</div>
+        <div className="coach-chinese">
+          <RubyText chinese={current.chinese} pinyin={current.pinyin} data-testid="coach-ruby" />
+        </div>
         {current.english && <div className="coach-english">{current.english}</div>}
         {!current.audioUrl && (
           <p className="audio-needed">New audio needed — I will use a device voice for this line.</p>

@@ -2156,3 +2156,76 @@ body {
   color: var(--deep-red);
   font-weight: 600;
 }
+
+/* Per-character ruby pinyin: one syllable sits directly above its character. */
+.ruby-line {
+  display: inline;
+}
+
+.ruby-unit {
+  display: inline-flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: flex-end;
+  vertical-align: baseline;
+  ruby-position: over;
+  ruby-align: center;
+  white-space: nowrap;
+  margin: 0 0.05em;
+}
+
+.ruby-han {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1em;
+  line-height: 1.15;
+  font-weight: inherit;
+}
+
+.ruby-py,
+.ruby-unit > rt,
+.ruby-unit rt {
+  display: block;
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 0.6em;
+  line-height: 1.2;
+  font-style: normal;
+  font-weight: 600;
+  text-align: center;
+  color: var(--ink-black);
+  letter-spacing: -0.01em;
+  padding-bottom: 0.15em;
+}
+
+.ruby-punct {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: inherit;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.ruby-punct .ruby-py {
+  visibility: hidden;
+}
+
+.ruby-line--dark .ruby-py,
+.ruby-line--dark .ruby-unit rt,
+.podium-view .ruby-py,
+.podium-view .ruby-unit rt {
+  color: #f7f3dc;
+}
+
+.coach-chinese {
+  line-height: 1.75;
+}
+
+.podium-chinese {
+  line-height: 2.05;
+}
+
+.current-line-display .ruby-line,
+.line-chinese .ruby-line,
+.practice-chinese .ruby-line,
+.key-chinese .ruby-line,
+.vocab-chinese .ruby-line {
+  display: inline;
+}

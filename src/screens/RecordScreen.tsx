@@ -3,6 +3,7 @@ import type { SpeechLine, UserProgress, LineScore, SyllableScore } from '../type
 import { scoreTranscription, calculateOverallScore, detectPitch } from '../scoring';
 import { addLineScore } from '../storage';
 import { assetUrl } from '../assetUrl';
+import RubyText from '../components/RubyText';
 
 interface RecordScreenProps {
   speechLines: SpeechLine[];
@@ -191,8 +192,9 @@ export default function RecordScreen({ speechLines, progress, onRefresh }: Recor
 
       {currentLine && (
         <div className="current-line-display">
-          <div className="line-chinese">{currentLine.chinese}</div>
-          <div className="line-pinyin">{currentLine.pinyin}</div>
+          <div className="line-chinese">
+            <RubyText chinese={currentLine.chinese} pinyin={currentLine.pinyin} />
+          </div>
           <div className="line-english">{currentLine.english}</div>
         </div>
       )}

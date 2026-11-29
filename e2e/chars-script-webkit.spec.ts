@@ -32,6 +32,6 @@ test('tricky words player lists every word with pinyin and English', async ({ pa
   await expect(page.getByTestId('words-player')).toBeVisible()
   await expect(page.locator('.word-row')).toHaveCount(30)
   await expect(page.locator('.word-row').first().locator('.word-zh')).not.toBeEmpty()
-  await expect(page.locator('.word-row').first().locator('.word-py')).not.toBeEmpty()
+  await expect(page.locator('.word-row').first().locator('.ruby-py').first()).not.toBeEmpty()
   await expect(page.locator('.word-row').first().locator('.word-en')).not.toBeEmpty()
 })

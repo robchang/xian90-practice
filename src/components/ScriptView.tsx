@@ -33,7 +33,7 @@ export default function ScriptView({
       {lines.map((line, idx) => {
         const chunks = chunksForLine(line)
         let cursor = 0
-        const units = charPinyinUnits(line.chinese)
+        const units = charPinyinUnits(line.chinese, line.pinyin)
         return (
           <article
             key={line.number}

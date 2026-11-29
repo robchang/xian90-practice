@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { DailyLesson, UserProgress } from '../types';
 import WordsAudioPlayer from '../components/WordsAudioPlayer';
+import RubyText from '../components/RubyText';
 
 interface ArchiveScreenProps {
   lessons: DailyLesson[];
@@ -30,8 +31,9 @@ export default function ArchiveScreen({ lessons, progress }: ArchiveScreenProps)
           <div className="vocab-list">
             {selectedLesson.vocabulary.map((word, idx) => (
               <div key={idx} className="vocab-item">
-                <div className="vocab-chinese">{word.chinese}</div>
-                <div className="vocab-pinyin">{word.pinyin}</div>
+                <div className="vocab-chinese">
+                  <RubyText chinese={word.chinese} pinyin={word.pinyin} />
+                </div>
                 <div className="vocab-english">{word.english}</div>
                 {word.example && <div className="vocab-example">{word.example}</div>}
               </div>
@@ -52,8 +54,9 @@ export default function ArchiveScreen({ lessons, progress }: ArchiveScreenProps)
             <div key={idx} className="practice-line">
               {typeof line === 'string' ? line : (
                 <>
-                  <div className="practice-chinese">{line.chinese}</div>
-                  <div className="practice-pinyin">{line.pinyin}</div>
+                  <div className="practice-chinese">
+                    <RubyText chinese={line.chinese} pinyin={line.pinyin} />
+                  </div>
                   <div className="practice-english">{line.english}</div>
                 </>
               )}

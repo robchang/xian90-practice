@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { SpeechLine } from '../types'
 import { spokenPinyin } from '../speechPinyin'
+import RubyText from '../components/RubyText'
 import { SIMPLER_OPTIONS } from '../simplerSpeech'
-import { markHardWords, type HardToken } from '../hsk'
 import {
   formatSpeechPlain,
   lineNeedsNewAudio,
@@ -25,33 +25,6 @@ interface MySpeechScreenProps {
   onRestore: (snapshot: SpeechSnapshot) => Promise<void> | void
   onRevertAll: () => Promise<void> | void
   demo?: 'editor' | 'simple' | null
-}
-
-function HardText({ tokens }: { tokens: HardToken[] }) {
-  const [open, setOpen] = useState<string | null>(null)
-  return (
-    <span className="hard-text">
-      {tokens.map((tok, i) =>
-        tok.hard ? (
-          <button
-            type="button"
-            key={`${tok.start}-${i}`}
-            className="hard-word"
-            onClick={() => setOpen(open === tok.text ? null : tok.text)}
-          >
-            {tok.text}
-            {open === tok.text && (
-              <span className="hard-tip">
-                {tok.meaning || 'This word is above about HSK 3.'}
-              </span>
-            )}
-          </button>
-        ) : (
-          <span key={`${tok.start}-${i}`}>{tok.text}</span>
-        )
-      )}
-    </span>
-  )
 }
 
 export default function MySpeechScreen({
@@ -233,7 +206,9 @@ export default function MySpeechScreen({
                       data-testid={`speech-edit-${index}`}
                     />
                   </label>
-                  <p className="line-pinyin">{line.pinyin || spokenPinyin(line.chinese)}</p>
+                  <p className="line-pinyin">
+                    <RubyText chinese={line.chinese} pinyin={line.pinyin || spokenPinyin(line.chinese)} />
+                  </p>
                   <label className="myspeech-label">
                     English
                     <textarea
@@ -247,9 +222,8 @@ export default function MySpeechScreen({
               ) : (
                 <>
                   <p className="line-chinese">
-                    <HardText tokens={markHardWords(line.chinese)} />
+                    <RubyText chinese={line.chinese} pinyin={line.pinyin || spokenPinyin(line.chinese)} />
                   </p>
-                  <p className="line-pinyin">{line.pinyin || spokenPinyin(line.chinese)}</p>
                   <p className="line-english">{line.english}</p>
                 </>
               )}
@@ -292,8 +266,9 @@ export default function MySpeechScreen({
                 <ul className="simple-options" data-testid={`simple-list-${index}`}>
                   {simple.map((opt) => (
                     <li key={opt.chinese}>
-                      <p className="line-chinese">{opt.chinese}</p>
-                      <p className="line-pinyin">{spokenPinyin(opt.chinese)}</p>
+                      <p className="line-chinese">
+                        <RubyText chinese={opt.chinese} pinyin={spokenPinyin(opt.chinese)} />
+                      </p>
                       <p className="line-english">{opt.english}</p>
                       <button
                         type="button"

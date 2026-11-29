@@ -3,6 +3,7 @@ import type { DailyLesson, UserProgress } from '../types';
 import type { FocusItem, WeakItem } from '../focusSession';
 import { updateStreak, markDayComplete } from '../storage';
 import WordsAudioPlayer from '../components/WordsAudioPlayer';
+import RubyText from '../components/RubyText';
 
 interface TodayScreenProps {
   lessons: DailyLesson[];
@@ -106,8 +107,9 @@ export default function TodayScreen({ lessons, progress, targetDate, onRefresh, 
           {currentLesson.story.keySentence && currentLesson.story.keySentence.chinese && (
             <div className="key-sentence">
               <h4>Key Sentence:</h4>
-              <div className="key-chinese">{currentLesson.story.keySentence.chinese}</div>
-              <div className="key-pinyin">{currentLesson.story.keySentence.pinyin}</div>
+              <div className="key-chinese">
+                <RubyText chinese={currentLesson.story.keySentence.chinese} pinyin={currentLesson.story.keySentence.pinyin} />
+              </div>
               <div className="key-english">{currentLesson.story.keySentence.english}</div>
             </div>
           )}
@@ -117,8 +119,9 @@ export default function TodayScreen({ lessons, progress, targetDate, onRefresh, 
         <div className="vocab-list">
           {currentLesson.vocabulary.map((word, idx) => (
             <div key={idx} className="vocab-item">
-              <div className="vocab-chinese">{word.chinese}</div>
-              <div className="vocab-pinyin">{word.pinyin}</div>
+              <div className="vocab-chinese">
+                <RubyText chinese={word.chinese} pinyin={word.pinyin} />
+              </div>
               <div className="vocab-english">{word.english}</div>
               {word.example && <div className="vocab-example">{word.example}</div>}
             </div>
@@ -138,8 +141,9 @@ export default function TodayScreen({ lessons, progress, targetDate, onRefresh, 
             <div key={idx} className="practice-line">
               {typeof line === 'string' ? line : (
                 <>
-                  <div className="practice-chinese">{line.chinese}</div>
-                  <div className="practice-pinyin">{line.pinyin}</div>
+                  <div className="practice-chinese">
+                    <RubyText chinese={line.chinese} pinyin={line.pinyin} />
+                  </div>
                   <div className="practice-english">{line.english}</div>
                 </>
               )}
