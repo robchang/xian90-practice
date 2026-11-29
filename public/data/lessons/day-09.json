@@ -1,0 +1,71 @@
+{
+  "day": 9,
+  "date": "2026-11-29",
+  "story": {
+    "title": "Today's goal: line 10 flows naturally, with a clear contrast",
+    "content": "Today: line 10 sounds natural and calm, with 不是自己 and 而是国家和同胞 as two balanced halves. Build it in three chunks: 因为他心里想的 / 不是自己 / 而是国家和同胞. Learn it by ear first; look at the characters, not the pinyin. No progress file yet: tap \"Send progress to my coach\" in the app's Progress screen and paste it in the chat so I can tailor tomorrow.",
+    "keySentence": {
+      "chinese": "因为他心里想的，不是自己，而是国家和同胞。",
+      "pinyin": "Yīnwèi tā xīnli xiǎng de, bú shì zìjǐ, ér shì guójiā hé tóngbāo.",
+      "english": "Because what was in his heart was not himself, but the country and his compatriots."
+    }
+  },
+  "vocabulary": [
+    {
+      "chinese": "心里",
+      "pinyin": "xīnli",
+      "english": "in (his) heart",
+      "example": "他心里想着国家。Tā xīnli xiǎngzhe guójiā."
+    },
+    {
+      "chinese": "自己",
+      "pinyin": "zìjǐ",
+      "english": "oneself",
+      "example": "不是自己。Bú shì zìjǐ."
+    },
+    {
+      "chinese": "而是",
+      "pinyin": "ér shì",
+      "english": "but rather",
+      "example": "而是国家。Ér shì guójiā."
+    },
+    {
+      "chinese": "国家",
+      "pinyin": "guójiā",
+      "english": "country",
+      "example": "国家和同胞。Guójiā hé tóngbāo."
+    },
+    {
+      "chinese": "同胞",
+      "pinyin": "tóngbāo",
+      "english": "compatriots",
+      "example": "国家和同胞。Guójiā hé tóngbāo."
+    }
+  ],
+  "practiceLines": [
+    {
+      "chinese": "因为他心里想的，不是自己，而是国家和同胞。",
+      "pinyin": "Yīnwèi tā xīnli xiǎng de, bú shì zìjǐ, ér shì guójiā hé tóngbāo.",
+      "english": "Because what was in his heart was not himself, but the country and his compatriots."
+    }
+  ],
+  "pronunciationTip": "PRONUNCIATION CLINIC. (1) 不 changes: 不是 is spoken bú shì (不 turns rising before the 4th tone 是; dictionary tone is bù). Say it short and light, then give 是 a clean falling tone. Contrast: 不是 bú shì vs 而是 ér shì (both lead into 是; the first rises, the second is a rising 而). (2) zh/ch/sh vs z/c/s: 自己 zìjǐ uses plain \"z\" (tongue behind the teeth, like \"dz\"), while 是 shì and 国家 are different: 是 uses \"sh\" with the tongue curled back. Contrast: 自己 zìjǐ vs 是 shì. (3) j and tóngbāo: 家 jiā and 己 jǐ use \"j\" (smile, tongue flat, like \"jee\"). 同胞 tóngbāo: 同 is 2nd tone (rising), 胞 is 1st tone (high and flat). Also 3rd tones: 想的 xiǎng de is neutral after; 国家 guójiā is rising then high. Neutral tones: 心里 xīnli, 的 de: short and soft. DELIVERY: pause briefly after 因为他心里想的 (comma). Pause again after 不是自己. Stress 自己 lightly, then 国家和同胞 with more weight, slowing down on 同胞. Pace: about 6 to 7 seconds for the whole line.\n**Daily run-through:** read all 13 lines of the main speech aloud once (about 90 sec), then listen to full_speech_normal.mp3 once. Practice plan (10–15 min): listen to today's shadowing.mp3 (3 min); shadow each chunk twice, then the whole line twice; record line 10 in the app's Speak coach and compare; listen to full_speech_normal.mp3 once.",
+  "quiz": [
+    {
+      "id": "q9-1",
+      "type": "character-to-meaning",
+      "question": "Review from Day 8: in 问心无愧, which tone is 无, and which is 愧?",
+      "correct": "无 wú is 2nd (rising); 愧 kuì is 4th (falling).",
+      "options": [
+        "无 wú is 2nd (rising); 愧 kuì is 4th (falling)."
+      ]
+    }
+  ],
+  "audioFiles": {
+    "story": "/audio/daily/day-09/lines/line_01.mp3",
+    "shadowing": "/audio/daily/day-09/shadowing.mp3",
+    "words": "/audio/daily/day-09/words.mp3",
+    "fullNormal": "/audio/daily/day-09/full_normal.mp3",
+    "fullSlow": "/audio/daily/day-09/full_slow.mp3"
+  }
+}
