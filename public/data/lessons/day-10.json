@@ -1,0 +1,81 @@
+{
+  "day": 10,
+  "date": "2026-11-30",
+  "story": {
+    "title": "Today's goal: lines 11–13 close the speech with warmth and weight",
+    "content": "Today: lines 11, 12 and 13 sound calm and sincere, ending with a slow, clear 团结、和平、繁荣. Learn them by ear first and look at the characters, not the pinyin. Still no progress file: in the app's 字 tab mark unknown characters, tap \"Send progress to my coach\" in the Progress screen, and paste it in this chat so I can tailor tomorrow.",
+    "keySentence": {
+      "chinese": "愿中华民族团结、和平、繁荣！",
+      "pinyin": "Yuàn Zhōnghuá mínzú tuánjié, hépíng, fánróng!",
+      "english": "May the Chinese nation be united, at peace, and prosperous!"
+    }
+  },
+  "vocabulary": [
+    {
+      "chinese": "忘记",
+      "pinyin": "wàngjì",
+      "english": "to forget",
+      "example": "不能忘记。Bù néng wàngjì."
+    },
+    {
+      "chinese": "下一代",
+      "pinyin": "xià yí dài",
+      "english": "the next generation",
+      "example": "让下一代记住。Ràng xià yí dài jìzhù."
+    },
+    {
+      "chinese": "历史",
+      "pinyin": "lìshǐ",
+      "english": "history",
+      "example": "这段历史。Zhè duàn lìshǐ."
+    },
+    {
+      "chinese": "民族",
+      "pinyin": "mínzú",
+      "english": "nation, people",
+      "example": "中华民族。Zhōnghuá mínzú."
+    },
+    {
+      "chinese": "团结",
+      "pinyin": "tuánjié",
+      "english": "united, unity",
+      "example": "民族团结。Mínzú tuánjié."
+    }
+  ],
+  "practiceLines": [
+    {
+      "chinese": "我们不能忘记这样的爱国将领。",
+      "pinyin": "Wǒmen bù néng wàngjì zhèyàng de àiguó jiànglǐng.",
+      "english": "We must not forget patriotic generals like this."
+    },
+    {
+      "chinese": "也要让下一代记住这段历史。",
+      "pinyin": "Yě yào ràng xià yí dài jìzhù zhè duàn lìshǐ.",
+      "english": "And we must let the next generation remember this history."
+    },
+    {
+      "chinese": "愿中华民族团结、和平、繁荣！谢谢大家！",
+      "pinyin": "Yuàn Zhōnghuá mínzú tuánjié, hépíng, fánróng! Xièxie dàjiā!",
+      "english": "May the Chinese nation be united, at peace and prosperous! Thank you all!"
+    }
+  ],
+  "pronunciationTip": "PRONUNCIATION CLINIC. (1) 不 and 一: 不能 is bù néng (不 stays 4th before a 2nd tone). 下一代 is spoken xià yí dài (一 turns rising before the 4th tone 代; dictionary tone is yī). (2) zh/ch/sh vs z/c/s: 这 zhè, 中 zhōng and 住 zhù use curled \"zh\"; 族 zú and 这样 zhèyàng differ from plain \"z\". Contrast: 住 zhù vs 族 zú, 民族 mínzú has plain \"z\". (3) j/q/x and ü: 记 jì, 结 jié, 将 jiāng use \"j\" with a smile; 愿 yuàn has ü sound (lips round, like \"ü-an\"); 团 tuán vs 繁 fán, keep t aspirated. Third-tone changes: 我们 wǒmen, 也要 yě yào, 领 lǐng. Say the first of two third tones lower and short: 我们 and 也要 sound like \"wó\" and \"yé\". Neutral tones: 们 men, 谢谢 xièxie. DELIVERY: Line 11, short pause after 我们不能忘记, stress 爱国将领. Line 12, pause after 也要让下一代, stress 记住; slow slightly on 这段历史. Line 13: pause after 愿, then slow and equal weight on 团结 / 和平 / 繁荣 with a brief pause at each comma, then a warm, smiling 谢谢大家. Pace: about 5 seconds for each of lines 11 and 12, and 8 seconds for line 13.\n**Daily run-through:** read all 13 lines of the main speech aloud once (about 90 sec), then listen to full_speech_normal.mp3 once. Practice plan (10–15 min): listen to today's shadowing.mp3 (3 min); shadow each chunk twice, then each whole line twice; record lines 11–13 in the app's Speak coach and compare; listen to full_speech_normal.mp3 once with the characters-first Script view.",
+  "quiz": [
+    {
+      "id": "q10-1",
+      "type": "character-to-meaning",
+      "question": "Review from Day 9: in 不是自己, how do you say 不, and why?",
+      "correct": "bú, rising, because 是 is 4th tone.",
+      "options": [
+        "bú, rising, because 是 is 4th tone."
+      ]
+    }
+  ],
+  "audioFiles": {
+    "story": "/audio/daily/day-10/lines/line_01.mp3",
+    "shadowing": "/audio/daily/day-10/shadowing.mp3",
+    "words": "/audio/daily/day-10/words.mp3",
+    "fullNormal": "/audio/daily/day-10/full_normal.mp3",
+    "fullSlow": "/audio/daily/day-10/full_slow.mp3"
+  }
+}

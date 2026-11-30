@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "kind": "lines",
+  "audio": "full_slow.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "lines": [
+    {
+      "number": 1,
+      "chinese": "我们不能忘记这样的爱国将领。",
+      "start": 0.0,
+      "end": 3.763
+    },
+    {
+      "number": 2,
+      "chinese": "我们不能忘记 这样的 爱国将领",
+      "start": 5.263,
+      "end": 9.782
+    },
+    {
+      "number": 3,
+      "chinese": "也要让下一代记住这段历史。",
+      "start": 11.282,
+      "end": 14.321
+    },
+    {
+      "number": 4,
+      "chinese": "也要让下一代 记住 这段历史",
+      "start": 15.821,
+      "end": 20.349
+    },
+    {
+      "number": 5,
+      "chinese": "愿中华民族团结、和平、繁荣！谢谢大家！",
+      "start": 21.849,
+      "end": 29.252
+    },
+    {
+      "number": 6,
+      "chinese": "愿中华民族 团结 和平 繁荣 谢谢大家",
+      "start": 30.752,
+      "end": 38.531
+    }
+  ]
+}
