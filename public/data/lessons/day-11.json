@@ -1,0 +1,81 @@
+{
+  "day": 11,
+  "date": "2026-12-01",
+  "story": {
+    "title": "Today's goal: your 3 trickiest lines (4, 8, 9) plus your first full run-through",
+    "content": "Today: lines 4, 8 and 9 sound steady and clear, then say the whole speech once from the characters, looking at the page only for a glance. No progress file yet: in the app's 字 tab mark unknown characters, tap \"Send progress to my coach\" in the Progress screen, and paste it in this chat so I can tailor tomorrow. Until then I picked the three longest, trickiest lines.",
+    "keySentence": {
+      "chinese": "做事情，要问心无愧。",
+      "pinyin": "Zuò shìqing, yào wèn xīn wú kuì.",
+      "english": "Do things so that your conscience is clear."
+    }
+  },
+  "vocabulary": [
+    {
+      "chinese": "停止",
+      "pinyin": "tíngzhǐ",
+      "english": "to stop",
+      "example": "停止内战。Tíngzhǐ nèizhàn."
+    },
+    {
+      "chinese": "一致",
+      "pinyin": "yízhì",
+      "english": "united, in agreement",
+      "example": "一致抗日。Yízhì kàngrì."
+    },
+    {
+      "chinese": "怨恨",
+      "pinyin": "yuànhèn",
+      "english": "resentment",
+      "example": "一点怨恨。Yì diǎn yuànhèn."
+    },
+    {
+      "chinese": "明白",
+      "pinyin": "míngbai",
+      "english": "to understand",
+      "example": "我明白了。Wǒ míngbai le."
+    },
+    {
+      "chinese": "问心无愧",
+      "pinyin": "wèn xīn wú kuì",
+      "english": "a clear conscience",
+      "example": "要问心无愧。Yào wèn xīn wú kuì."
+    }
+  ],
+  "practiceLines": [
+    {
+      "chinese": "九十年前，我的祖父和杨虎城将军，为了停止内战、一致抗日，发动了西安事变。",
+      "pinyin": "Jiǔshí nián qián, wǒ de zǔfù hé Yáng Hǔchéng jiāngjūn, wèile tíngzhǐ nèizhàn, yízhì kàngrì, fādòng le Xī'ān Shìbiàn.",
+      "english": "Ninety years ago, my grandfather and General Yang Hucheng, to stop civil war and unite against Japan, launched the Xi'an Incident."
+    },
+    {
+      "chinese": "他失去了那么多，可是我从来没有看到他有一点怨恨。",
+      "pinyin": "Tā shīqù le nàme duō, kěshì wǒ cónglái méiyǒu kàndào tā yǒu yì diǎn yuànhèn.",
+      "english": "He lost so much, yet I never saw him with even a trace of resentment."
+    },
+    {
+      "chinese": "后来我明白了。祖父九十岁时说过：做事情，要问心无愧。",
+      "pinyin": "Hòulái wǒ míngbai le. Zǔfù jiǔshí suì shí shuōguo: zuò shìqing, yào wèn xīn wú kuì.",
+      "english": "Later I understood. When my grandfather was ninety he said: in whatever you do, keep a clear conscience."
+    }
+  ],
+  "pronunciationTip": "PRACTICE CHUNKS. Line 4: 九十年前 / 我的祖父和杨虎城将军 / 为了停止内战 / 一致抗日 / 发动了西安事变. Line 8: 他失去了那么多 / 可是我从来没有看到他 / 有一点怨恨. Line 9: 后来我明白了 / 祖父九十岁时说过 / 做事情 / 要问心无愧. PRONUNCIATION CLINIC. (1) zh/ch/sh vs z/c/s: curl the tongue back for 止 zhǐ, 致 zhì, 事 shì, 愧 kuì has no curl. Contrast: 停止 tíngzhǐ vs 祖父 zǔfù; 事变 shìbiàn vs 祖父 zǔfù. (2) 一 changes: 一致 is spoken yízhì (dictionary yīzhì), 一点 is spoken yì diǎn, because 一 turns rising before a 4th tone and falls before a 3rd tone. (3) Third tones: 九十 jiǔshí, 祖父 zǔfù and 我的 wǒ de: before another third tone, say the first one low and short (\"jiú\" style) but do not write it. 问心无愧: wèn (4th, drop), xīn (high flat), wú (rising), kuì (drop): drop, high, rise, drop. 将军 here is jiāngjūn (not jiàng). DELIVERY: Line 4: breathe after 九十年前 and after 杨虎城将军; short beat at the 、; stress 停止内战 and 一致抗日; slow down on 西安事变. Line 8: pause after 那么多; stress 怨恨. Line 9: full stop after 我明白了; pause after 说过; then say 要问心无愧 slowly, with weight, one beat on each character group. Pace: line 4 about 9 seconds, line 8 about 6, line 9 about 8.\n**Daily run-through:** FIRST FULL RUN-THROUGH. Read all 13 lines aloud once at a calm pace (about 90 seconds), recording it in the app's Speak coach, mostly from the characters. Listen to full_speech_normal.mp3 once afterwards and compare. Practice plan (10–15 min): listen to today's shadowing.mp3 (3 min); shadow each chunk twice, then each whole line twice; record lines 4, 8, 9 in the Speak coach; then the full run-through with a recording; finish with full_speech_normal.mp3 in the characters-first Script view. Also available: full_speech_slow.mp3 and shadowing_drill.mp3.",
+  "quiz": [
+    {
+      "id": "q11-1",
+      "type": "character-to-meaning",
+      "question": "Review from Day 10: how do you say 下一代, and why?",
+      "correct": "xià yí dài, 一 turns rising before the 4th tone 代.",
+      "options": [
+        "xià yí dài, 一 turns rising before the 4th tone 代."
+      ]
+    }
+  ],
+  "audioFiles": {
+    "story": "/audio/daily/day-11/lines/line_01.mp3",
+    "shadowing": "/audio/daily/day-11/shadowing.mp3",
+    "words": "/audio/daily/day-11/words.mp3",
+    "fullNormal": "/audio/daily/day-11/full_normal.mp3",
+    "fullSlow": "/audio/daily/day-11/full_slow.mp3"
+  }
+}
