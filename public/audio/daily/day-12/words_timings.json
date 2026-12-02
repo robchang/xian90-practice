@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "audio": "words.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "words": [
+    {
+      "chinese": "领导",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 0.0,
+          "end": 0.87
+        },
+        {
+          "start": 3.139,
+          "end": 3.923
+        }
+      ]
+    },
+    {
+      "chinese": "来宾",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 6.198,
+          "end": 6.892
+        },
+        {
+          "start": 9.115,
+          "end": 9.809
+        }
+      ]
+    },
+    {
+      "chinese": "感谢",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 12.008,
+          "end": 12.667
+        },
+        {
+          "start": 14.913,
+          "end": 15.573
+        }
+      ]
+    },
+    {
+      "chinese": "邀请",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 17.85,
+          "end": 18.628
+        },
+        {
+          "start": 20.946,
+          "end": 21.724
+        }
+      ]
+    },
+    {
+      "chinese": "孙子",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 24.067,
+          "end": 24.795
+        },
+        {
+          "start": 27.056,
+          "end": 27.772
+        }
+      ]
+    },
+    {
+      "chinese": "张居信",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 30.031,
+          "end": 30.982
+        },
+        {
+          "start": 33.235,
+          "end": 34.186
+        }
+      ]
+    },
+    {
+      "chinese": "主办方",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 36.421,
+          "end": 37.291
+        },
+        {
+          "start": 39.536,
+          "end": 40.406
+        }
+      ]
+    },
+    {
+      "chinese": "祖父",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 42.686,
+          "end": 43.425
+        },
+        {
+          "start": 45.699,
+          "end": 46.428
+        }
+      ]
+    },
+    {
+      "chinese": "问心无愧",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 48.659,
+          "end": 49.889
+        },
+        {
+          "start": 52.119,
+          "end": 53.568
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "kind": "lines",
+  "audio": "full_slow.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "lines": [
+    {
+      "number": 1,
+      "chinese": "尊敬的各位领导、各位来宾：大家好！",
+      "start": 0.0,
+      "end": 4.851
+    },
+    {
+      "number": 2,
+      "chinese": "尊敬的 各位领导 各位来宾 大家好",
+      "start": 6.351,
+      "end": 11.294
+    },
+    {
+      "number": 3,
+      "chinese": "我叫张居信，是张学良将军的孙子。",
+      "start": 12.794,
+      "end": 16.964
+    },
+    {
+      "number": 4,
+      "chinese": "我叫张居信 是张学良将军的孙子",
+      "start": 18.464,
+      "end": 22.635
+    },
+    {
+      "number": 5,
+      "chinese": "感谢主办方邀请我来到北京。",
+      "start": 24.135,
+      "end": 27.42
+    },
+    {
+      "number": 6,
+      "chinese": "感谢主办方 邀请我 来到北京",
+      "start": 28.92,
+      "end": 33.416
+    },
+    {
+      "number": 7,
+      "chinese": "后来我明白了。祖父九十岁时说过：做事情，要问心无愧。",
+      "start": 34.916,
+      "end": 43.354
+    },
+    {
+      "number": 8,
+      "chinese": "后来我明白了 祖父九十岁时说过 做事情 要问心无愧",
+      "start": 44.854,
+      "end": 52.299
+    }
+  ]
+}
