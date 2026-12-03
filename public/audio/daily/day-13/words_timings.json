@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "audio": "words.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "words": [
+    {
+      "chinese": "祖父",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 0.0,
+          "end": 0.847
+        },
+        {
+          "start": 3.132,
+          "end": 3.86
+        }
+      ]
+    },
+    {
+      "chinese": "内战",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 6.114,
+          "end": 6.65
+        },
+        {
+          "start": 8.917,
+          "end": 9.451
+        }
+      ]
+    },
+    {
+      "chinese": "抗日",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 11.703,
+          "end": 12.493
+        },
+        {
+          "start": 14.75,
+          "end": 15.541
+        }
+      ]
+    },
+    {
+      "chinese": "自由",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 17.826,
+          "end": 18.519
+        },
+        {
+          "start": 20.796,
+          "end": 21.49
+        }
+      ]
+    },
+    {
+      "chinese": "陪",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 23.739,
+          "end": 24.214
+        },
+        {
+          "start": 26.457,
+          "end": 26.936
+        }
+      ]
+    },
+    {
+      "chinese": "一致",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 29.235,
+          "end": 29.877
+        },
+        {
+          "start": 32.142,
+          "end": 32.793
+        }
+      ]
+    },
+    {
+      "chinese": "一直",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 35.022,
+          "end": 35.791
+        },
+        {
+          "start": 38.062,
+          "end": 38.832
+        }
+      ]
+    },
+    {
+      "chinese": "西安事变",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 41.096,
+          "end": 42.09
+        },
+        {
+          "start": 44.359,
+          "end": 45.349
+        }
+      ]
+    },
+    {
+      "chinese": "失去",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 47.625,
+          "end": 48.285
+        },
+        {
+          "start": 50.55,
+          "end": 51.201
+        }
+      ]
+    },
+    {
+      "chinese": "自由",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 53.466,
+          "end": 54.161
+        },
+        {
+          "start": 56.436,
+          "end": 57.132
+        }
+      ]
+    },
+    {
+      "chinese": "问心无愧",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 59.383,
+          "end": 60.586
+        },
+        {
+          "start": 62.844,
+          "end": 64.296
+        }
+      ]
+    }
+  ]
+}
