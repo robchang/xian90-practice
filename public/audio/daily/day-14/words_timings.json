@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "audio": "words.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "words": [
+    {
+      "chinese": "看望",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 0.0,
+          "end": 0.701
+        },
+        {
+          "start": 2.981,
+          "end": 3.621
+        }
+      ]
+    },
+    {
+      "chinese": "怨恨",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 5.929,
+          "end": 6.654
+        },
+        {
+          "start": 8.895,
+          "end": 9.62
+        }
+      ]
+    },
+    {
+      "chinese": "从来",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 11.86,
+          "end": 12.453
+        },
+        {
+          "start": 14.726,
+          "end": 15.318
+        }
+      ]
+    },
+    {
+      "chinese": "一岁",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 17.603,
+          "end": 18.128
+        },
+        {
+          "start": 20.424,
+          "end": 20.949
+        }
+      ]
+    },
+    {
+      "chinese": "一点",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 23.238,
+          "end": 23.94
+        },
+        {
+          "start": 26.227,
+          "end": 26.929
+        }
+      ]
+    },
+    {
+      "chinese": "不是",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 29.179,
+          "end": 29.701
+        },
+        {
+          "start": 31.938,
+          "end": 32.451
+        }
+      ]
+    },
+    {
+      "chinese": "问心无愧",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 34.701,
+          "end": 35.925
+        },
+        {
+          "start": 38.161,
+          "end": 39.385
+        }
+      ]
+    },
+    {
+      "chinese": "同胞",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 41.616,
+          "end": 42.279
+        },
+        {
+          "start": 44.498,
+          "end": 45.161
+        }
+      ]
+    },
+    {
+      "chinese": "事情",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 47.415,
+          "end": 48.017
+        },
+        {
+          "start": 50.339,
+          "end": 50.941
+        }
+      ]
+    },
+    {
+      "chinese": "明白",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 53.235,
+          "end": 53.847
+        },
+        {
+          "start": 56.068,
+          "end": 56.88
+        }
+      ]
+    }
+  ]
+}
