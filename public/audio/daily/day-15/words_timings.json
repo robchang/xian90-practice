@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "audio": "words.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "words": [
+    {
+      "chinese": "邀请",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "start": 3.198,
+          "end": 3.976
+        }
+      ]
+    },
+    {
+      "chinese": "爱国",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 6.287,
+          "end": 7.211
+        },
+        {
+          "start": 9.468,
+          "end": 10.392
+        }
+      ]
+    },
+    {
+      "chinese": "下一代",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 12.656,
+          "end": 13.357
+        },
+        {
+          "start": 15.638,
+          "end": 16.36
+        }
+      ]
+    },
+    {
+      "chinese": "团结",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 18.588,
+          "end": 19.345
+        },
+        {
+          "start": 21.57,
+          "end": 22.326
+        }
+      ]
+    },
+    {
+      "chinese": "和平",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 24.586,
+          "end": 25.467
+        },
+        {
+          "start": 27.75,
+          "end": 28.631
+        }
+      ]
+    },
+    {
+      "chinese": "繁荣",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 30.941,
+          "end": 31.737
+        },
+        {
+          "start": 34.041,
+          "end": 34.809
+        }
+      ]
+    },
+    {
+      "chinese": "居信",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 37.016,
+          "end": 37.579
+        },
+        {
+          "start": 39.833,
+          "end": 40.397
+        }
+      ]
+    },
+    {
+      "chinese": "不能",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 42.652,
+          "end": 43.161
+        },
+        {
+          "start": 45.427,
+          "end": 45.936
+        }
+      ]
+    },
+    {
+      "chinese": "不是",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 48.204,
+          "end": 48.714
+        },
+        {
+          "start": 50.964,
+          "end": 51.474
+        }
+      ]
+    },
+    {
+      "chinese": "领导",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 53.738,
+          "end": 54.52
+        },
+        {
+          "start": 56.79,
+          "end": 57.574
+        }
+      ]
+    },
+    {
+      "chinese": "孙子",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 59.871,
+          "end": 60.613
+        },
+        {
+          "start": 62.868,
+          "end": 63.816
+        }
+      ]
+    }
+  ]
+}

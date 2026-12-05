@@ -83,6 +83,12 @@
       "date": "2026-12-04",
       "title": "Fri 4 Dec 2026",
       "file": "day-14.json"
+    },
+    {
+      "day": 15,
+      "date": "2026-12-05",
+      "title": "Sat 5 Dec 2026",
+      "file": "day-15.json"
     }
   ]
 }
