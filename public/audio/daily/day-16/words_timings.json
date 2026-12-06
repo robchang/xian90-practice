@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "audio": "words.mp3",
+  "voice": "zh-CN-YunxiNeural",
+  "words": [
+    {
+      "chinese": "失去",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 0.0,
+          "end": 0.758
+        },
+        {
+          "start": 3.033,
+          "end": 3.68
+        }
+      ]
+    },
+    {
+      "chinese": "陪",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 5.921,
+          "end": 6.399
+        },
+        {
+          "start": 8.641,
+          "end": 9.117
+        }
+      ]
+    },
+    {
+      "chinese": "看望",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 11.36,
+          "end": 11.989
+        },
+        {
+          "start": 14.27,
+          "end": 14.91
+        }
+      ]
+    },
+    {
+      "chinese": "怨恨",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 17.218,
+          "end": 17.934
+        },
+        {
+          "start": 20.186,
+          "end": 20.902
+        }
+      ]
+    },
+    {
+      "chinese": "一致",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 23.177,
+          "end": 23.819
+        },
+        {
+          "start": 26.084,
+          "end": 26.726
+        }
+      ]
+    },
+    {
+      "chinese": "一直",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 28.965,
+          "end": 29.734
+        },
+        {
+          "start": 32.005,
+          "end": 32.774
+        }
+      ]
+    },
+    {
+      "chinese": "一岁",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 35.059,
+          "end": 35.584
+        },
+        {
+          "start": 37.868,
+          "end": 38.397
+        }
+      ]
+    },
+    {
+      "chinese": "一点",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 40.669,
+          "end": 41.371
+        },
+        {
+          "start": 43.658,
+          "end": 44.36
+        }
+      ]
+    },
+    {
+      "chinese": "此后",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 46.646,
+          "end": 47.422
+        },
+        {
+          "start": 49.701,
+          "end": 50.478
+        }
+      ]
+    },
+    {
+      "chinese": "事变",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 52.746,
+          "end": 53.355
+        },
+        {
+          "start": 55.617,
+          "end": 56.23
+        }
+      ]
+    },
+    {
+      "chinese": "祖父",
+      "pinyin": "",
+      "english": "",
+      "spans": [
+        {
+          "start": 58.506,
+          "end": 59.236
+        },
+        {
+          "start": 61.519,
+          "end": 62.472
+        }
+      ]
+    }
+  ]
+}
